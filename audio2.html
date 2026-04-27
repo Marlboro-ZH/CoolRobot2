@@ -29,34 +29,43 @@
         .container {
             width: 92%;
             max-width: 420px;
-            padding: 30px 20px;
+            padding: 35px 25px;
             background: rgba(0, 0, 0, 0.55);
             border-radius: 20px;
             backdrop-filter: blur(10px);
             box-shadow: 0 0 30px rgba(130, 0, 255, 0.3);
             text-align: center;
+            color: #ffffff;
         }
 
-        h2 {
-            color: #fff;
-            font-size: 22px;
-            margin-bottom: 25px;
+        h1 {
+            font-size: 28px;
+            margin-bottom: 8px;
+            color: #ffffff;
             text-shadow: 0 0 10px #0ff, 0 0 20px #f0f;
         }
 
+        .tip {
+            font-size: 15px;
+            margin-bottom: 30px;
+            color: #ffffff;
+        }
+
         audio {
-            width: 100%;
-            outline: none;
+            width: 100% !important;
+            display: block !important;
+            visibility: visible !important;
+            opacity: 1 !important;
             border-radius: 50px;
         }
     </style>
 </head>
 
-<div class="title"><h1>Cool Robot</h1></div>
-    <div class="tip">From：TeamTen</div>
-    <div class="player">
-        <!-- 在这里替换成你的音频文件名 -->
-        <audio controls autoplay="false" src="CoolRobot.mp3" style="width:100%"></audio>
+<body>
+    <div class="container">
+        <h1>Cool Robot</h1>
+        <div class="tip">From：TeamTen</div>
+        <audio controls autoplay="false" src="CoolRobot2.mp3"></audio>
     </div>
 </body>
 </html>

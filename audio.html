@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CoolRobot 音频播放</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            width: 100%;
+            min-height: 100vh;
+            background-image: url('CRBK.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+
+        .container {
+            width: 92%;
+            max-width: 420px;
+            padding: 30px 20px;
+            background: rgba(0, 0, 0, 0.55);
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 0 30px rgba(130, 0, 255, 0.3);
+            text-align: center;
+        }
+
+        h2 {
+            color: #fff;
+            font-size: 22px;
+            margin-bottom: 25px;
+            text-shadow: 0 0 10px #0ff, 0 0 20px #f0f;
+        }
+
+        audio {
+            width: 100%;
+            outline: none;
+            border-radius: 50px;
+        }
+    </style>
+</head>
+
+<div class="title"><h1>Cool Robot</h1></div>
+    <div class="tip">From：TeamTen</div>
+    <div class="player">
+        <!-- 在这里替换成你的音频文件名 -->
+        <audio controls autoplay="false" src="CoolRobot.mp3" style="width:100%"></audio>
+    </div>
+</body>
+</html>
